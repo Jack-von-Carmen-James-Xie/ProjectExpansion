@@ -1,0 +1,1545 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_8b7f9224efe42ca3972d9bb8256f9060 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/leaflet.markercluster.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.1.0/MarkerCluster.Default.css"/>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_8b7f9224efe42ca3972d9bb8256f9060" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_8b7f9224efe42ca3972d9bb8256f9060 = L.map(
+                "map_8b7f9224efe42ca3972d9bb8256f9060",
+                {
+                    center: [-27.766548990483493, 135.3388502880502],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 4,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_381619e48e304619b1aba153c6cd6b3e = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_381619e48e304619b1aba153c6cd6b3e.addTo(map_8b7f9224efe42ca3972d9bb8256f9060);
+        
+    
+            var feature_group_5b2484fa1409b2597885fbee6d937f7d = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var marker_cluster_c3f1920a232c3a7a3f7744d69e36a13d = L.markerClusterGroup(
+                {
+}
+            );
+        
+    
+            var marker_e423eeabded80b1c2fdd60314ba8fbde = L.marker(
+                [-35.338694, 149.147617],
+                {
+}
+            ).addTo(marker_cluster_c3f1920a232c3a7a3f7744d69e36a13d);
+        
+    
+            var icon_fafb0d17acebf1d87d1d90c59d2af9cc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "location-crosshairs",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ce138bd0486a9e22789118f4f82aac1c = L.popup({
+  "maxWidth": 400,
+  "minWidth": 250,
+});
+
+        
+            
+                var html_4a73f9deaabd1fe23c0e559a243e1245 = $(`<div id="html_4a73f9deaabd1fe23c0e559a243e1245" style="width: 100.0%; height: 100.0%;">     <b>Mountain View Aged Care Centre</b><br>     <b>Care Type:</b> Residential Care<br>     <b>Places:</b> 67<br>     <b>Overall STAR Rating:</b> 4<br>     <b>RAD Pricing:</b> $600K<br>     <b>Address:</b> 301 Goyder St, Narrabundah, ACT     </div>`)[0];
+                popup_ce138bd0486a9e22789118f4f82aac1c.setContent(html_4a73f9deaabd1fe23c0e559a243e1245);
+            
+        
+
+        marker_e423eeabded80b1c2fdd60314ba8fbde.bindPopup(popup_ce138bd0486a9e22789118f4f82aac1c)
+        ;
+
+        
+    
+    
+                marker_e423eeabded80b1c2fdd60314ba8fbde.setIcon(icon_fafb0d17acebf1d87d1d90c59d2af9cc);
+            
+    
+            var marker_2f5d95614ae21d8714f4d85cc5d413ec = L.marker(
+                [-31.43668317, 152.91464122],
+                {
+}
+            ).addTo(marker_cluster_c3f1920a232c3a7a3f7744d69e36a13d);
+        
+    
+            var icon_752c174e98a72561f460b3674dca2818 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "location-crosshairs",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_33511768c0196b98b43e791d3046ed57 = L.popup({
+  "maxWidth": 400,
+  "minWidth": 250,
+});
+
+        
+            
+                var html_3a9862ca3b052225c7bde0f17e8b2929 = $(`<div id="html_3a9862ca3b052225c7bde0f17e8b2929" style="width: 100.0%; height: 100.0%;">     <b>Bethany Aged Care Centre</b><br>     <b>Care Type:</b> Residential Care<br>     <b>Places:</b> 83<br>     <b>Overall STAR Rating:</b> 4<br>     <b>RAD Pricing:</b> $400K - $500K<br>     <b>Address:</b> 2-6 Gray Street, Port Macquarie, NSW     </div>`)[0];
+                popup_33511768c0196b98b43e791d3046ed57.setContent(html_3a9862ca3b052225c7bde0f17e8b2929);
+            
+        
+
+        marker_2f5d95614ae21d8714f4d85cc5d413ec.bindPopup(popup_33511768c0196b98b43e791d3046ed57)
+        ;
+
+        
+    
+    
+                marker_2f5d95614ae21d8714f4d85cc5d413ec.setIcon(icon_752c174e98a72561f460b3674dca2818);
+            
+    
+            var marker_62b75927d27c26c25f7ce7e1583a512a = L.marker(
+                [-32.94721928, 151.75746821],
+                {
+}
+            ).addTo(marker_cluster_c3f1920a232c3a7a3f7744d69e36a13d);
+        
+    
+            var icon_8a5d028c72a658dc12b069071e72c1bf = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "location-crosshairs",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_055f6cb385d9e5a96c65146f007f9ac9 = L.popup({
+  "maxWidth": 400,
+  "minWidth": 250,
+});
+
+        
+            
+                var html_47fe62f6c1362179ba58febc66f6013e = $(`<div id="html_47fe62f6c1362179ba58febc66f6013e" style="width: 100.0%; height: 100.0%;">     <b>Carpenter Court Aged Care Centre</b><br>     <b>Care Type:</b> Residential Care<br>     <b>Places:</b> 42<br>     <b>Overall STAR Rating:</b> 4<br>     <b>RAD Pricing:</b> $350K - $480K<br>     <b>Address:</b> 46 John Parade, Merewether, NSW     </div>`)[0];
+                popup_055f6cb385d9e5a96c65146f007f9ac9.setContent(html_47fe62f6c1362179ba58febc66f6013e);
+            
+        
+
+        marker_62b75927d27c26c25f7ce7e1583a512a.bindPopup(popup_055f6cb385d9e5a96c65146f007f9ac9)
+        ;
+
+        
+    
+    
+                marker_62b75927d27c26c25f7ce7e1583a512a.setIcon(icon_8a5d028c72a658dc12b069071e72c1bf);
+            
+    
+            var marker_6051cde2690821487f60e2ad7624f5ce = L.marker(
+                [-33.735333, 151.301016],
+                {
+}
+            ).addTo(marker_cluster_c3f1920a232c3a7a3f7744d69e36a13d);
+        
+    
+            var icon_1e54c624475e4f8c69a23229aab887f6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "location-crosshairs",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a1e368ed3e0acd125caae0c8da9f3fbd = L.popup({
+  "maxWidth": 400,
+  "minWidth": 250,
+});
+
+        
+            
+                var html_2ce7f539afa491176511a5bf1b983e52 = $(`<div id="html_2ce7f539afa491176511a5bf1b983e52" style="width: 100.0%; height: 100.0%;">     <b>Elizabeth Jenkins Place Aged Care Centre</b><br>     <b>Care Type:</b> Residential Care<br>     <b>Places:</b> 126<br>     <b>Overall STAR Rating:</b> 4<br>     <b>RAD Pricing:</b> $525K - $850K<br>     <b>Address:</b> 8 Homestead Avenue, Collaroy, NSW     </div>`)[0];
+                popup_a1e368ed3e0acd125caae0c8da9f3fbd.setContent(html_2ce7f539afa491176511a5bf1b983e52);
+            
+        
+
+        marker_6051cde2690821487f60e2ad7624f5ce.bindPopup(popup_a1e368ed3e0acd125caae0c8da9f3fbd)
+        ;
+
+        
+    
+    
+                marker_6051cde2690821487f60e2ad7624f5ce.setIcon(icon_1e54c624475e4f8c69a23229aab887f6);
+            
+    
+            var marker_2d6dbb7ed130f86241b60d8592bab5d6 = L.marker(
+                [-33.735333, 151.301015],
+                {
+}
+            ).addTo(marker_cluster_c3f1920a232c3a7a3f7744d69e36a13d);
+        
+    
+            var icon_eab14985a0d0bace87dd2ac48df486bf = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "location-crosshairs",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_692d6cf14408b1aa9635c64e42dc64d7 = L.popup({
+  "maxWidth": 400,
+  "minWidth": 250,
+});
+
+        
+            
+                var html_07025711fd0fce360b2de57c78619460 = $(`<div id="html_07025711fd0fce360b2de57c78619460" style="width: 100.0%; height: 100.0%;">     <b>Pacific Lodge Aged Care Centre</b><br>     <b>Care Type:</b> Residential Care<br>     <b>Places:</b> 50<br>     <b>Overall STAR Rating:</b> 4<br>     <b>RAD Pricing:</b> $600K - $650K<br>     <b>Address:</b> 8 Homestead Avenue, Collaroy, NSW     </div>`)[0];
+                popup_692d6cf14408b1aa9635c64e42dc64d7.setContent(html_07025711fd0fce360b2de57c78619460);
+            
+        
+
+        marker_2d6dbb7ed130f86241b60d8592bab5d6.bindPopup(popup_692d6cf14408b1aa9635c64e42dc64d7)
+        ;
+
+        
+    
+    
+                marker_2d6dbb7ed130f86241b60d8592bab5d6.setIcon(icon_eab14985a0d0bace87dd2ac48df486bf);
+            
+    
+            var marker_147b22416913732bc13d7ba36c7f8f75 = L.marker(
+                [-34.76210651, 149.69825137],
+                {
+}
+            ).addTo(marker_cluster_c3f1920a232c3a7a3f7744d69e36a13d);
+        
+    
+            var icon_7a939c5075a3b8ec54c2e90bfef27309 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "location-crosshairs",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a8460fa9cc5b5ac52749754783494dc9 = L.popup({
+  "maxWidth": 400,
+  "minWidth": 250,
+});
+
+        
+            
+                var html_b2487fdaf8b544bc11786aa1c049f96d = $(`<div id="html_b2487fdaf8b544bc11786aa1c049f96d" style="width: 100.0%; height: 100.0%;">     <b>Gill Waminda Aged Care Centre</b><br>     <b>Care Type:</b> Residential Care<br>     <b>Places:</b> 103<br>     <b>Overall STAR Rating:</b> 4<br>     <b>RAD Pricing:</b> $395K - $475K<br>     <b>Address:</b> 4 Mary Street, Goulburn, NSW     </div>`)[0];
+                popup_a8460fa9cc5b5ac52749754783494dc9.setContent(html_b2487fdaf8b544bc11786aa1c049f96d);
+            
+        
+
+        marker_147b22416913732bc13d7ba36c7f8f75.bindPopup(popup_a8460fa9cc5b5ac52749754783494dc9)
+        ;
+
+        
+    
+    
+                marker_147b22416913732bc13d7ba36c7f8f75.setIcon(icon_7a939c5075a3b8ec54c2e90bfef27309);
+            
+    
+            var marker_a8443a37971060e416e400bc21ecb4ec = L.marker(
+                [-33.93965582, 151.13485582],
+                {
+}
+            ).addTo(marker_cluster_c3f1920a232c3a7a3f7744d69e36a13d);
+        
+    
+            var icon_3f67c7f82017f7d1c3ecb9bfb4ba1b08 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "location-crosshairs",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ff0eea12ddcba148403a8bc2c11b0ec1 = L.popup({
+  "maxWidth": 400,
+  "minWidth": 250,
+});
+
+        
+            
+                var html_fc9755853ebc1aadc4c060426a90a31e = $(`<div id="html_fc9755853ebc1aadc4c060426a90a31e" style="width: 100.0%; height: 100.0%;">     <b>Macquarie Lodge Aged Care Centre</b><br>     <b>Care Type:</b> Residential Care<br>     <b>Places:</b> 130<br>     <b>Overall STAR Rating:</b> 4<br>     <b>RAD Pricing:</b> $350K - $650K<br>     <b>Address:</b> 171 Wollongong Road, Arncliffe, NSW     </div>`)[0];
+                popup_ff0eea12ddcba148403a8bc2c11b0ec1.setContent(html_fc9755853ebc1aadc4c060426a90a31e);
+            
+        
+
+        marker_a8443a37971060e416e400bc21ecb4ec.bindPopup(popup_ff0eea12ddcba148403a8bc2c11b0ec1)
+        ;
+
+        
+    
+    
+                marker_a8443a37971060e416e400bc21ecb4ec.setIcon(icon_3f67c7f82017f7d1c3ecb9bfb4ba1b08);
+            
+    
+            var marker_ba56dffab5c19c94e11619bb03c0fefb = L.marker(
+                [-33.90848368, 151.14372027],
+                {
+}
+            ).addTo(marker_cluster_c3f1920a232c3a7a3f7744d69e36a13d);
+        
+    
+            var icon_c94db3055de8469849a1ea585aa1f662 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "location-crosshairs",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4982def301f065cae23562a53a919878 = L.popup({
+  "maxWidth": 400,
+  "minWidth": 250,
+});
+
+        
+            
+                var html_b50f32810e7d4ea155159daac53f8b6e = $(`<div id="html_b50f32810e7d4ea155159daac53f8b6e" style="width: 100.0%; height: 100.0%;">     <b>Maybanke Aged Care Centre</b><br>     <b>Care Type:</b> Residential Care<br>     <b>Places:</b> 38<br>     <b>Overall STAR Rating:</b> 4<br>     <b>RAD Pricing:</b> $485K - $525K<br>     <b>Address:</b> 80 Wardell Road, Dulwich Hill, NSW     </div>`)[0];
+                popup_4982def301f065cae23562a53a919878.setContent(html_b50f32810e7d4ea155159daac53f8b6e);
+            
+        
+
+        marker_ba56dffab5c19c94e11619bb03c0fefb.bindPopup(popup_4982def301f065cae23562a53a919878)
+        ;
+
+        
+    
+    
+                marker_ba56dffab5c19c94e11619bb03c0fefb.setIcon(icon_c94db3055de8469849a1ea585aa1f662);
+            
+    
+            var marker_47f01f7a6b0a12e4ac5f992eab9e02f0 = L.marker(
+                [-33.85583705, 151.1849277],
+                {
+}
+            ).addTo(marker_cluster_c3f1920a232c3a7a3f7744d69e36a13d);
+        
+    
+            var icon_8357e770f9d407ca9ff1def4c9001e15 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "location-crosshairs",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d50d3ec4a3df162a3e68bf7524aeb1e5 = L.popup({
+  "maxWidth": 400,
+  "minWidth": 250,
+});
+
+        
+            
+                var html_9ba4a2c8e009cf57c53dc294161f88ff = $(`<div id="html_9ba4a2c8e009cf57c53dc294161f88ff" style="width: 100.0%; height: 100.0%;">     <b>Montrose Aged Care Centre</b><br>     <b>Care Type:</b> Residential Care<br>     <b>Places:</b> 44<br>     <b>Overall STAR Rating:</b> 4<br>     <b>RAD Pricing:</b> $450K<br>     <b>Address:</b> 13 Thames Street, Balmain, NSW     </div>`)[0];
+                popup_d50d3ec4a3df162a3e68bf7524aeb1e5.setContent(html_9ba4a2c8e009cf57c53dc294161f88ff);
+            
+        
+
+        marker_47f01f7a6b0a12e4ac5f992eab9e02f0.bindPopup(popup_d50d3ec4a3df162a3e68bf7524aeb1e5)
+        ;
+
+        
+    
+    
+                marker_47f01f7a6b0a12e4ac5f992eab9e02f0.setIcon(icon_8357e770f9d407ca9ff1def4c9001e15);
+            
+    
+            var marker_6282bb792769cda622686928df00c062 = L.marker(
+                [-33.89957214, 151.00347069],
+                {
+}
+            ).addTo(marker_cluster_c3f1920a232c3a7a3f7744d69e36a13d);
+        
+    
+            var icon_640a460ae626867faaabd7c3a568f207 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "location-crosshairs",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f2422a227f633007a6913ce241d485f4 = L.popup({
+  "maxWidth": 400,
+  "minWidth": 250,
+});
+
+        
+            
+                var html_0083f29861255585692a5275bbba60e0 = $(`<div id="html_0083f29861255585692a5275bbba60e0" style="width: 100.0%; height: 100.0%;">     <b>Weeroona Aged Care Centre</b><br>     <b>Care Type:</b> Residential Care<br>     <b>Places:</b> 104<br>     <b>Overall STAR Rating:</b> 4<br>     <b>RAD Pricing:</b> $425K - $740K<br>     <b>Address:</b> 14 Trebartha Street, Bass Hill, NSW     </div>`)[0];
+                popup_f2422a227f633007a6913ce241d485f4.setContent(html_0083f29861255585692a5275bbba60e0);
+            
+        
+
+        marker_6282bb792769cda622686928df00c062.bindPopup(popup_f2422a227f633007a6913ce241d485f4)
+        ;
+
+        
+    
+    
+                marker_6282bb792769cda622686928df00c062.setIcon(icon_640a460ae626867faaabd7c3a568f207);
+            
+    
+            var marker_9075e644e0615890abec791c8729a864 = L.marker(
+                [-33.43845749, 151.37806855],
+                {
+}
+            ).addTo(marker_cluster_c3f1920a232c3a7a3f7744d69e36a13d);
+        
+    
+            var icon_29fc5c5baedebf2c7950ebed372be3ab = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "location-crosshairs",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_33314c223847aaa0f6b9a64e613ea61c = L.popup({
+  "maxWidth": 400,
+  "minWidth": 250,
+});
+
+        
+            
+                var html_d66c057a12b22cb8e983740dc7319f61 = $(`<div id="html_d66c057a12b22cb8e983740dc7319f61" style="width: 100.0%; height: 100.0%;">     <b>Woodport Aged Care Centre</b><br>     <b>Care Type:</b> Residential Care<br>     <b>Places:</b> 140<br>     <b>Overall STAR Rating:</b> 4<br>     <b>RAD Pricing:</b> $350K - $550K<br>     <b>Address:</b> 120-140 The Entrance Road, Erina, NSW     </div>`)[0];
+                popup_33314c223847aaa0f6b9a64e613ea61c.setContent(html_d66c057a12b22cb8e983740dc7319f61);
+            
+        
+
+        marker_9075e644e0615890abec791c8729a864.bindPopup(popup_33314c223847aaa0f6b9a64e613ea61c)
+        ;
+
+        
+    
+    
+                marker_9075e644e0615890abec791c8729a864.setIcon(icon_29fc5c5baedebf2c7950ebed372be3ab);
+            
+    
+            var marker_36183471fd21fba297e8d495d98c44cd = L.marker(
+                [-23.37952127, 150.49741796],
+                {
+}
+            ).addTo(marker_cluster_c3f1920a232c3a7a3f7744d69e36a13d);
+        
+    
+            var icon_4d6a062df8468186557774344e0759c8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "location-crosshairs",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2c3f8e7218110db02308389c0c4cab29 = L.popup({
+  "maxWidth": 400,
+  "minWidth": 250,
+});
+
+        
+            
+                var html_72fac4bed869c8783e854c11d2c00235 = $(`<div id="html_72fac4bed869c8783e854c11d2c00235" style="width: 100.0%; height: 100.0%;">     <b>Bethesda Aged Care Centre</b><br>     <b>Care Type:</b> Residential Care<br>     <b>Places:</b> 50<br>     <b>Overall STAR Rating:</b> 4<br>     <b>RAD Pricing:</b> $300K - $350K<br>     <b>Address:</b> 58 Talford Street, Rockhampton, QLD     </div>`)[0];
+                popup_2c3f8e7218110db02308389c0c4cab29.setContent(html_72fac4bed869c8783e854c11d2c00235);
+            
+        
+
+        marker_36183471fd21fba297e8d495d98c44cd.bindPopup(popup_2c3f8e7218110db02308389c0c4cab29)
+        ;
+
+        
+    
+    
+                marker_36183471fd21fba297e8d495d98c44cd.setIcon(icon_4d6a062df8468186557774344e0759c8);
+            
+    
+            var marker_ba193147f7902b18ebf6bd24378e3e98 = L.marker(
+                [-27.50821655, 152.95598865],
+                {
+}
+            ).addTo(marker_cluster_c3f1920a232c3a7a3f7744d69e36a13d);
+        
+    
+            var icon_9ca8c71bff3d41b0e778e320c295b6a4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "location-crosshairs",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3f78b0632b6c43302e78c97e63d668a6 = L.popup({
+  "maxWidth": 400,
+  "minWidth": 250,
+});
+
+        
+            
+                var html_42205924ecd5eba1c4f023d0cd17b1bb = $(`<div id="html_42205924ecd5eba1c4f023d0cd17b1bb" style="width: 100.0%; height: 100.0%;">     <b>The Cairns Aged Care Centre at Chapel Hill</b><br>     <b>Care Type:</b> Residential Care<br>     <b>Places:</b> 126<br>     <b>Overall STAR Rating:</b> 4<br>     <b>RAD Pricing:</b> $475K - $700K<br>     <b>Address:</b> 730 Moggill Road, Chapel Hill, QLD     </div>`)[0];
+                popup_3f78b0632b6c43302e78c97e63d668a6.setContent(html_42205924ecd5eba1c4f023d0cd17b1bb);
+            
+        
+
+        marker_ba193147f7902b18ebf6bd24378e3e98.bindPopup(popup_3f78b0632b6c43302e78c97e63d668a6)
+        ;
+
+        
+    
+    
+                marker_ba193147f7902b18ebf6bd24378e3e98.setIcon(icon_9ca8c71bff3d41b0e778e320c295b6a4);
+            
+    
+            var marker_141e0347b07114d2114ff62018341ceb = L.marker(
+                [-16.4655807, 145.365365],
+                {
+}
+            ).addTo(marker_cluster_c3f1920a232c3a7a3f7744d69e36a13d);
+        
+    
+            var icon_f3779a23baa422065009a9035ad0735d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "location-crosshairs",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3256445ddc282eca5d39ccdbb69623f1 = L.popup({
+  "maxWidth": 400,
+  "minWidth": 250,
+});
+
+        
+            
+                var html_5845c88399fdb6bf4aaf925d94259972 = $(`<div id="html_5845c88399fdb6bf4aaf925d94259972" style="width: 100.0%; height: 100.0%;">     <b>Kubirri Aged Care Centre</b><br>     <b>Care Type:</b> Residential Care<br>     <b>Places:</b> 42<br>     <b>Overall STAR Rating:</b> 4<br>     <b>RAD Pricing:</b> $380k - $390k<br>     <b>Address:</b> 49 Johnston Road, Mossman, QLD     </div>`)[0];
+                popup_3256445ddc282eca5d39ccdbb69623f1.setContent(html_5845c88399fdb6bf4aaf925d94259972);
+            
+        
+
+        marker_141e0347b07114d2114ff62018341ceb.bindPopup(popup_3256445ddc282eca5d39ccdbb69623f1)
+        ;
+
+        
+    
+    
+                marker_141e0347b07114d2114ff62018341ceb.setIcon(icon_f3779a23baa422065009a9035ad0735d);
+            
+    
+            var marker_4798edc4711f1fc18d9ab60cecdfda42 = L.marker(
+                [-27.592957, 152.849491],
+                {
+}
+            ).addTo(marker_cluster_c3f1920a232c3a7a3f7744d69e36a13d);
+        
+    
+            var icon_ef5f058b6aba882bb5d02399c58605c7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "location-crosshairs",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bb7ab60abb1ae887e0535c14455ce244 = L.popup({
+  "maxWidth": 400,
+  "minWidth": 250,
+});
+
+        
+            
+                var html_45e80ae7ee051199eef1e914e48b9613 = $(`<div id="html_45e80ae7ee051199eef1e914e48b9613" style="width: 100.0%; height: 100.0%;">     <b>Riverview Gardens Aged Care Centre</b><br>     <b>Care Type:</b> Residential Care<br>     <b>Places:</b> 167<br>     <b>Overall STAR Rating:</b> 4<br>     <b>RAD Pricing:</b> $325K - $450K<br>     <b>Address:</b> 2 Moggill Ferry Road, Riverview, QLD     </div>`)[0];
+                popup_bb7ab60abb1ae887e0535c14455ce244.setContent(html_45e80ae7ee051199eef1e914e48b9613);
+            
+        
+
+        marker_4798edc4711f1fc18d9ab60cecdfda42.bindPopup(popup_bb7ab60abb1ae887e0535c14455ce244)
+        ;
+
+        
+    
+    
+                marker_4798edc4711f1fc18d9ab60cecdfda42.setIcon(icon_ef5f058b6aba882bb5d02399c58605c7);
+            
+    
+            var marker_8560af28eb6f1dd3906e9848bbada5b9 = L.marker(
+                [-34.85494343, 138.55727415],
+                {
+}
+            ).addTo(marker_cluster_c3f1920a232c3a7a3f7744d69e36a13d);
+        
+    
+            var icon_c0f09c46a2d524617ddbed2ee35300f6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "location-crosshairs",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_62e6dfc43edbfed78f223aea2319d298 = L.popup({
+  "maxWidth": 400,
+  "minWidth": 250,
+});
+
+        
+            
+                var html_c8b05a8b0e3f841a994f03dafdb80f6e = $(`<div id="html_c8b05a8b0e3f841a994f03dafdb80f6e" style="width: 100.0%; height: 100.0%;">     <b>Linsell Lodge Aged Care Centre</b><br>     <b>Care Type:</b> Residential Care<br>     <b>Places:</b> 95<br>     <b>Overall STAR Rating:</b> 3<br>     <b>RAD Pricing:</b> $500K - $550K<br>     <b>Address:</b> 2-16 Cardigan Street, Angle Park, SA     </div>`)[0];
+                popup_62e6dfc43edbfed78f223aea2319d298.setContent(html_c8b05a8b0e3f841a994f03dafdb80f6e);
+            
+        
+
+        marker_8560af28eb6f1dd3906e9848bbada5b9.bindPopup(popup_62e6dfc43edbfed78f223aea2319d298)
+        ;
+
+        
+    
+    
+                marker_8560af28eb6f1dd3906e9848bbada5b9.setIcon(icon_c0f09c46a2d524617ddbed2ee35300f6);
+            
+    
+            var marker_d045d33e8130ba105bf5f242c39ba738 = L.marker(
+                [-42.85366178, 147.30417879],
+                {
+}
+            ).addTo(marker_cluster_c3f1920a232c3a7a3f7744d69e36a13d);
+        
+    
+            var icon_4c43461b4decaebdced7af381ca95111 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "location-crosshairs",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3e72baa890a60ef515784185173753a6 = L.popup({
+  "maxWidth": 400,
+  "minWidth": 250,
+});
+
+        
+            
+                var html_3f96c1b56c05ac6da58a1d2fe97ff37b = $(`<div id="html_3f96c1b56c05ac6da58a1d2fe97ff37b" style="width: 100.0%; height: 100.0%;">     <b>Barrington Lodge Aged Care Centre</b><br>     <b>Care Type:</b> Residential Care<br>     <b>Places:</b> 77<br>     <b>Overall STAR Rating:</b> 4<br>     <b>RAD Pricing:</b> $400K - $550K<br>     <b>Address:</b> 120 Swanston Street, New Town, TAS     </div>`)[0];
+                popup_3e72baa890a60ef515784185173753a6.setContent(html_3f96c1b56c05ac6da58a1d2fe97ff37b);
+            
+        
+
+        marker_d045d33e8130ba105bf5f242c39ba738.bindPopup(popup_3e72baa890a60ef515784185173753a6)
+        ;
+
+        
+    
+    
+                marker_d045d33e8130ba105bf5f242c39ba738.setIcon(icon_4c43461b4decaebdced7af381ca95111);
+            
+    
+            var marker_759e3eba2f6608613ddc3e64e21b8ba6 = L.marker(
+                [-37.8036364, 144.89601065],
+                {
+}
+            ).addTo(marker_cluster_c3f1920a232c3a7a3f7744d69e36a13d);
+        
+    
+            var icon_0b1ab51f7d389e00b3a726f0db779847 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "location-crosshairs",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1e6df055155569c0d0ba1f8f341f271f = L.popup({
+  "maxWidth": 400,
+  "minWidth": 250,
+});
+
+        
+            
+                var html_2d1a1dc3917c9f4ae256d60e3782a11d = $(`<div id="html_2d1a1dc3917c9f4ae256d60e3782a11d" style="width: 100.0%; height: 100.0%;">     <b>James Barker House Aged Care Centre</b><br>     <b>Care Type:</b> Residential Care<br>     <b>Places:</b> 120<br>     <b>Overall STAR Rating:</b> 4<br>     <b>RAD Pricing:</b> $450K<br>     <b>Address:</b> 64 Buckley Street, Footscray, VIC     </div>`)[0];
+                popup_1e6df055155569c0d0ba1f8f341f271f.setContent(html_2d1a1dc3917c9f4ae256d60e3782a11d);
+            
+        
+
+        marker_759e3eba2f6608613ddc3e64e21b8ba6.bindPopup(popup_1e6df055155569c0d0ba1f8f341f271f)
+        ;
+
+        
+    
+    
+                marker_759e3eba2f6608613ddc3e64e21b8ba6.setIcon(icon_0b1ab51f7d389e00b3a726f0db779847);
+            
+    
+            var marker_b3294aa483d88b3bfa319483ef04342b = L.marker(
+                [-32.07853647, 116.00880652],
+                {
+}
+            ).addTo(marker_cluster_c3f1920a232c3a7a3f7744d69e36a13d);
+        
+    
+            var icon_2d09aa6323acd565e348e63a8602fb7c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "location-crosshairs",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3048307d2eed6fe2922e6a714c4dcd4d = L.popup({
+  "maxWidth": 400,
+  "minWidth": 250,
+});
+
+        
+            
+                var html_394966e021a6478bf0e23d60ed00a0d7 = $(`<div id="html_394966e021a6478bf0e23d60ed00a0d7" style="width: 100.0%; height: 100.0%;">     <b>Seaforth Gardens Aged Care Centre</b><br>     <b>Care Type:</b> Residential Care<br>     <b>Places:</b> 61<br>     <b>Overall STAR Rating:</b> 4<br>     <b>RAD Pricing:</b> $400K - $450K<br>     <b>Address:</b> 2542 Albany Highway, Gosnells, WA     </div>`)[0];
+                popup_3048307d2eed6fe2922e6a714c4dcd4d.setContent(html_394966e021a6478bf0e23d60ed00a0d7);
+            
+        
+
+        marker_b3294aa483d88b3bfa319483ef04342b.bindPopup(popup_3048307d2eed6fe2922e6a714c4dcd4d)
+        ;
+
+        
+    
+    
+                marker_b3294aa483d88b3bfa319483ef04342b.setIcon(icon_2d09aa6323acd565e348e63a8602fb7c);
+            
+    
+            marker_cluster_c3f1920a232c3a7a3f7744d69e36a13d.addTo(feature_group_5b2484fa1409b2597885fbee6d937f7d);
+        
+    
+            feature_group_5b2484fa1409b2597885fbee6d937f7d.addTo(map_8b7f9224efe42ca3972d9bb8256f9060);
+        
+    
+            var feature_group_ac3b6930977d932f64a05d66b788f20b = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var marker_cluster_723e45f18a00eb59ba611c6226a141cf = L.markerClusterGroup(
+                {
+}
+            );
+        
+    
+            var marker_78fdaec47f41c46c873cbc55000723bc = L.marker(
+                [-34.4274492084213, 150.89826543544703],
+                {
+}
+            ).addTo(marker_cluster_723e45f18a00eb59ba611c6226a141cf);
+        
+    
+            var icon_7d62f9c87f4726a4b6a5d1e0299528bb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "church",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bd686e4979b904992aa509515055d5b5 = L.popup({
+  "maxWidth": 400,
+  "minWidth": 250,
+});
+
+        
+            
+                var html_46dfd6bc91005375d5e32466a1d09b2e = $(`<div id="html_46dfd6bc91005375d5e32466a1d09b2e" style="width: 100.0%; height: 100.0%;">     <b>Scalabrinian Parish: International Centre</b><br>     <b>Priest:</b> Fr. Angelo Buffolo, cs<br>     <b>Contact:</b> 0420 946 486<br>     <b>Address:</b> 28 Stewart Street, Wollongong, NSW 2500     </div>`)[0];
+                popup_bd686e4979b904992aa509515055d5b5.setContent(html_46dfd6bc91005375d5e32466a1d09b2e);
+            
+        
+
+        marker_78fdaec47f41c46c873cbc55000723bc.bindPopup(popup_bd686e4979b904992aa509515055d5b5)
+        ;
+
+        
+    
+    
+                marker_78fdaec47f41c46c873cbc55000723bc.setIcon(icon_7d62f9c87f4726a4b6a5d1e0299528bb);
+            
+    
+            var marker_e14aedb8e93e18513f5f100322066f2b = L.marker(
+                [-33.92606583013957, 151.20120626000494],
+                {
+}
+            ).addTo(marker_cluster_723e45f18a00eb59ba611c6226a141cf);
+        
+    
+            var icon_5b6fec734c8c5415fe40cc0994daf019 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "church",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1c1ae7f0ffea50bdface6e5d04508073 = L.popup({
+  "maxWidth": 400,
+  "minWidth": 250,
+});
+
+        
+            
+                var html_05df119d2d1be5088897869b7877097e = $(`<div id="html_05df119d2d1be5088897869b7877097e" style="width: 100.0%; height: 100.0%;">     <b>Scalabrinian Parish: St. Therese Parish</b><br>     <b>Priest:</b> Fr. Reinaldo Vassoler, cs<br>     <b>Contact:</b> 02 9667 3040<br>     <b>Address:</b> 45 Sutherland St, Mascot NSW 2018     </div>`)[0];
+                popup_1c1ae7f0ffea50bdface6e5d04508073.setContent(html_05df119d2d1be5088897869b7877097e);
+            
+        
+
+        marker_e14aedb8e93e18513f5f100322066f2b.bindPopup(popup_1c1ae7f0ffea50bdface6e5d04508073)
+        ;
+
+        
+    
+    
+                marker_e14aedb8e93e18513f5f100322066f2b.setIcon(icon_5b6fec734c8c5415fe40cc0994daf019);
+            
+    
+            var marker_efecd14378fcf5f1c10f5bec65da4511 = L.marker(
+                [-33.89377175013143, 150.89822157656772],
+                {
+}
+            ).addTo(marker_cluster_723e45f18a00eb59ba611c6226a141cf);
+        
+    
+            var icon_60dcbcb8dbba82607de8a879b2cdb6b2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "church",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_08d0666e459eca8ead32998b6ac7678a = L.popup({
+  "maxWidth": 400,
+  "minWidth": 250,
+});
+
+        
+            
+                var html_26202e8902b605c6f3392093e6802829 = $(`<div id="html_26202e8902b605c6f3392093e6802829" style="width: 100.0%; height: 100.0%;">     <b>Scalabrinian Parish: Our Lady of Mt. Carmel Parish</b><br>     <b>Priest:</b> Fr. Delmar Silva, cs<br>     <b>Contact:</b> 02 9610 1025<br>     <b>Address:</b> 230 Humphries Rd, Bonnyrigg NSW 2177, Australia     </div>`)[0];
+                popup_08d0666e459eca8ead32998b6ac7678a.setContent(html_26202e8902b605c6f3392093e6802829);
+            
+        
+
+        marker_efecd14378fcf5f1c10f5bec65da4511.bindPopup(popup_08d0666e459eca8ead32998b6ac7678a)
+        ;
+
+        
+    
+    
+                marker_efecd14378fcf5f1c10f5bec65da4511.setIcon(icon_60dcbcb8dbba82607de8a879b2cdb6b2);
+            
+    
+            var marker_a4eeb023c65c4eb27a1bc9e777783970 = L.marker(
+                [-33.753753935740484, 151.29004858979022],
+                {
+}
+            ).addTo(marker_cluster_723e45f18a00eb59ba611c6226a141cf);
+        
+    
+            var icon_e2b414eb54798ea5378fe3132ba62bfa = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "church",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_698843341ec6cf36636826d61e3fa624 = L.popup({
+  "maxWidth": 400,
+  "minWidth": 250,
+});
+
+        
+            
+                var html_06341ad908882ace67a4de8e3540f646 = $(`<div id="html_06341ad908882ace67a4de8e3540f646" style="width: 100.0%; height: 100.0%;">     <b>Scalabrinian Parish: St Kevin's Catholic Church Warringah</b><br>     <b>Priest:</b> Fr. Delmar Silva, cs<br>     <b>Contact:</b> 02 9982 6536<br>     <b>Address:</b> 50 Oaks Ave, Dee Why NSW 2099     </div>`)[0];
+                popup_698843341ec6cf36636826d61e3fa624.setContent(html_06341ad908882ace67a4de8e3540f646);
+            
+        
+
+        marker_a4eeb023c65c4eb27a1bc9e777783970.bindPopup(popup_698843341ec6cf36636826d61e3fa624)
+        ;
+
+        
+    
+    
+                marker_a4eeb023c65c4eb27a1bc9e777783970.setIcon(icon_e2b414eb54798ea5378fe3132ba62bfa);
+            
+    
+            var marker_92bc96cc1615a4e6f5b5b7b185c79f0a = L.marker(
+                [-37.67224773461694, 145.018764214757],
+                {
+}
+            ).addTo(marker_cluster_723e45f18a00eb59ba611c6226a141cf);
+        
+    
+            var icon_e685d5ce3992af797e4d3da2340c5a98 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "church",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_65a97231d8475a01bd4253431777fe89 = L.popup({
+  "maxWidth": 400,
+  "minWidth": 250,
+});
+
+        
+            
+                var html_4bcf9da7fac2a5abef520c24e06b257a = $(`<div id="html_4bcf9da7fac2a5abef520c24e06b257a" style="width: 100.0%; height: 100.0%;">     <b>Scalabrinian Parish: St. Lukes Parish</b><br>     <b>Priest:</b> Fr. Luciano Toldo, cs<br>     <b>Contact:</b> (03) 9465 2180<br>     <b>Address:</b> 1A David St, Lalor VIC 3075     </div>`)[0];
+                popup_65a97231d8475a01bd4253431777fe89.setContent(html_4bcf9da7fac2a5abef520c24e06b257a);
+            
+        
+
+        marker_92bc96cc1615a4e6f5b5b7b185c79f0a.bindPopup(popup_65a97231d8475a01bd4253431777fe89)
+        ;
+
+        
+    
+    
+                marker_92bc96cc1615a4e6f5b5b7b185c79f0a.setIcon(icon_e685d5ce3992af797e4d3da2340c5a98);
+            
+    
+            var marker_b61ee3bd6d8857fd88de7356d62e45a6 = L.marker(
+                [-37.79220219988013, 144.9763469755344],
+                {
+}
+            ).addTo(marker_cluster_723e45f18a00eb59ba611c6226a141cf);
+        
+    
+            var icon_751850f078a06a330960edee55cf4293 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "church",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c13d317bc2ecbf2c506bd5f2277ab142 = L.popup({
+  "maxWidth": 400,
+  "minWidth": 250,
+});
+
+        
+            
+                var html_cd43198fad0bd53e7ff1f0cea8040744 = $(`<div id="html_cd43198fad0bd53e7ff1f0cea8040744" style="width: 100.0%; height: 100.0%;">     <b>Scalabrinian Parish: St. Brigid's Parish</b><br>     <b>Priest:</b> Fr. Fransiskus Yangminta, cs<br>     <b>Contact:</b> (03) 9489 6777<br>     <b>Address:</b> 378 Nicholson St, Fitzroy North VIC 3068     </div>`)[0];
+                popup_c13d317bc2ecbf2c506bd5f2277ab142.setContent(html_cd43198fad0bd53e7ff1f0cea8040744);
+            
+        
+
+        marker_b61ee3bd6d8857fd88de7356d62e45a6.bindPopup(popup_c13d317bc2ecbf2c506bd5f2277ab142)
+        ;
+
+        
+    
+    
+                marker_b61ee3bd6d8857fd88de7356d62e45a6.setIcon(icon_751850f078a06a330960edee55cf4293);
+            
+    
+            var marker_919d3349af8741a2219f7d059b5272e1 = L.marker(
+                [-27.465364517559323, 153.04539377204034],
+                {
+}
+            ).addTo(marker_cluster_723e45f18a00eb59ba611c6226a141cf);
+        
+    
+            var icon_9c32af6f59b463b91263fff6b974e3c1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "church",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_414c6f21941e387a61806a90f5511d4b = L.popup({
+  "maxWidth": 400,
+  "minWidth": 250,
+});
+
+        
+            
+                var html_358d5719454982e56d8daf28009add55 = $(`<div id="html_358d5719454982e56d8daf28009add55" style="width: 100.0%; height: 100.0%;">     <b>Scalabrinian Parish: Holy Spirit Parish</b><br>     <b>Priest:</b> Fr. Luis Antonio Diaz Lamus, cs<br>     <b>Contact:</b> (07) 3358 3744<br>     <b>Address:</b> 16 Villiers St, New Farm QLD 4005     </div>`)[0];
+                popup_414c6f21941e387a61806a90f5511d4b.setContent(html_358d5719454982e56d8daf28009add55);
+            
+        
+
+        marker_919d3349af8741a2219f7d059b5272e1.bindPopup(popup_414c6f21941e387a61806a90f5511d4b)
+        ;
+
+        
+    
+    
+                marker_919d3349af8741a2219f7d059b5272e1.setIcon(icon_9c32af6f59b463b91263fff6b974e3c1);
+            
+    
+            var marker_95f20ba597037e975e3e0b7e603927e3 = L.marker(
+                [-34.90541710261299, 138.5224323635159],
+                {
+}
+            ).addTo(marker_cluster_723e45f18a00eb59ba611c6226a141cf);
+        
+    
+            var icon_6c3f66fbad17d1841b360a4722a981e2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "church",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_eb86845cce884a772f8ce50b78e2c37d = L.popup({
+  "maxWidth": 400,
+  "minWidth": 250,
+});
+
+        
+            
+                var html_8619e98235c5e2c62e17fc0cf8e58739 = $(`<div id="html_8619e98235c5e2c62e17fc0cf8e58739" style="width: 100.0%; height: 100.0%;">     <b>Scalabrinian Parish: Mater Christi Parish</b><br>     <b>Priest:</b> Fr. Franco Lacanaria, cs<br>     <b>Contact:</b> (08) 8356 4036<br>     <b>Address:</b> 413 Grange Rd, Seaton SA 5023     </div>`)[0];
+                popup_eb86845cce884a772f8ce50b78e2c37d.setContent(html_8619e98235c5e2c62e17fc0cf8e58739);
+            
+        
+
+        marker_95f20ba597037e975e3e0b7e603927e3.bindPopup(popup_eb86845cce884a772f8ce50b78e2c37d)
+        ;
+
+        
+    
+    
+                marker_95f20ba597037e975e3e0b7e603927e3.setIcon(icon_6c3f66fbad17d1841b360a4722a981e2);
+            
+    
+            marker_cluster_723e45f18a00eb59ba611c6226a141cf.addTo(feature_group_ac3b6930977d932f64a05d66b788f20b);
+        
+    
+            feature_group_ac3b6930977d932f64a05d66b788f20b.addTo(map_8b7f9224efe42ca3972d9bb8256f9060);
+        
+    
+            var feature_group_29c025cbf3acd72cb25907aaaf2fc27e = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var marker_cluster_5384296376b5327ea089dfea3ec8db8a = L.markerClusterGroup(
+                {
+}
+            );
+        
+    
+            marker_cluster_5384296376b5327ea089dfea3ec8db8a.addTo(feature_group_29c025cbf3acd72cb25907aaaf2fc27e);
+        
+    
+            var marker_8b5e3f23ea8d38e10440e0d1e83eccbe = L.marker(
+                [-34.884391554103296, 138.5147993428699],
+                {
+}
+            ).addTo(feature_group_29c025cbf3acd72cb25907aaaf2fc27e);
+        
+    
+            var icon_b40d9282227682f8958b66ee3985f2f3 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "house-medical",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f543443177480827746fe85fc499a433 = L.popup({
+  "maxWidth": 400,
+  "minWidth": 250,
+});
+
+        
+            
+                var html_edab4a73a2448f55118300ccea2b876f = $(`<div id="html_edab4a73a2448f55118300ccea2b876f" style="width: 100.0%; height: 100.0%;">     <b>House of Saint Hilarion by Scalabrini</b><br>     <b>Places:</b> 120<br>     <b>Address:</b> 7 Kelly Ave, Seaton, SA 5023     </div>`)[0];
+                popup_f543443177480827746fe85fc499a433.setContent(html_edab4a73a2448f55118300ccea2b876f);
+            
+        
+
+        marker_8b5e3f23ea8d38e10440e0d1e83eccbe.bindPopup(popup_f543443177480827746fe85fc499a433)
+        ;
+
+        
+    
+    
+                marker_8b5e3f23ea8d38e10440e0d1e83eccbe.setIcon(icon_b40d9282227682f8958b66ee3985f2f3);
+            
+    
+            var marker_eb6e8a90635a40e9ea32e542f251951b = L.marker(
+                [-34.92990937971787, 138.5140603790399],
+                {
+}
+            ).addTo(feature_group_29c025cbf3acd72cb25907aaaf2fc27e);
+        
+    
+            var icon_3442933a6d30e40deb095b3316a373bb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "house-medical",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_333965ff7da1c93297494070667d82d4 = L.popup({
+  "maxWidth": 400,
+  "minWidth": 250,
+});
+
+        
+            
+                var html_8b55f2781a423c95e3bd5aef7eadce23 = $(`<div id="html_8b55f2781a423c95e3bd5aef7eadce23" style="width: 100.0%; height: 100.0%;">     <b>Villa Saint Hilarion by Scalabrini</b><br>     <b>Places:</b> 56<br>     <b>Address:</b> 21 Farncomb Rd, Fulham, SA 5024     </div>`)[0];
+                popup_333965ff7da1c93297494070667d82d4.setContent(html_8b55f2781a423c95e3bd5aef7eadce23);
+            
+        
+
+        marker_eb6e8a90635a40e9ea32e542f251951b.bindPopup(popup_333965ff7da1c93297494070667d82d4)
+        ;
+
+        
+    
+    
+                marker_eb6e8a90635a40e9ea32e542f251951b.setIcon(icon_3442933a6d30e40deb095b3316a373bb);
+            
+    
+            var marker_d64ab9c3fc377174bd4d471b0f5f1d37 = L.marker(
+                [-33.764874445590934, 151.24748852443028],
+                {
+}
+            ).addTo(feature_group_29c025cbf3acd72cb25907aaaf2fc27e);
+        
+    
+            var icon_d3c864d076e5c946f78c77bf22dab51e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "house-medical",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_492e626b545684e509832b10b28c7795 = L.popup({
+  "maxWidth": 400,
+  "minWidth": 250,
+});
+
+        
+            
+                var html_216618aa39988633f031d6e3d71a7b1b = $(`<div id="html_216618aa39988633f031d6e3d71a7b1b" style="width: 100.0%; height: 100.0%;">     <b>Scalabrini Allambie Heights</b><br>     <b>Places:</b> 78<br>     <b>Address:</b> 167 Allambie Rd, Allambie Heights NSW 2100     </div>`)[0];
+                popup_492e626b545684e509832b10b28c7795.setContent(html_216618aa39988633f031d6e3d71a7b1b);
+            
+        
+
+        marker_d64ab9c3fc377174bd4d471b0f5f1d37.bindPopup(popup_492e626b545684e509832b10b28c7795)
+        ;
+
+        
+    
+    
+                marker_d64ab9c3fc377174bd4d471b0f5f1d37.setIcon(icon_d3c864d076e5c946f78c77bf22dab51e);
+            
+    
+            var marker_0f0cde9338cef75403af302cce3a8c14 = L.marker(
+                [-33.946493568495214, 150.8105001833187],
+                {
+}
+            ).addTo(feature_group_29c025cbf3acd72cb25907aaaf2fc27e);
+        
+    
+            var icon_3338d18a43d365ca76af3bfea3ac09bb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "house-medical",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6532e32cb3cfc8485d69ef930ba4509d = L.popup({
+  "maxWidth": 400,
+  "minWidth": 250,
+});
+
+        
+            
+                var html_21dfb93afa9778f40aaebba5ce143313 = $(`<div id="html_21dfb93afa9778f40aaebba5ce143313" style="width: 100.0%; height: 100.0%;">     <b>Scalabrini Austral</b><br>     <b>Places:</b> 141<br>     <b>Address:</b> 65 Edmondson Ave, Austral NSW 2179     </div>`)[0];
+                popup_6532e32cb3cfc8485d69ef930ba4509d.setContent(html_21dfb93afa9778f40aaebba5ce143313);
+            
+        
+
+        marker_0f0cde9338cef75403af302cce3a8c14.bindPopup(popup_6532e32cb3cfc8485d69ef930ba4509d)
+        ;
+
+        
+    
+    
+                marker_0f0cde9338cef75403af302cce3a8c14.setIcon(icon_3338d18a43d365ca76af3bfea3ac09bb);
+            
+    
+            var marker_b90b6b874048ce29f438aeef5c12486d = L.marker(
+                [-33.94967112442429, 151.12965837841568],
+                {
+}
+            ).addTo(feature_group_29c025cbf3acd72cb25907aaaf2fc27e);
+        
+    
+            var icon_bd4e6606733a64e480a7ce6d78070ac1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "house-medical",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_34c9699249a0955427f63c4ef091b617 = L.popup({
+  "maxWidth": 400,
+  "minWidth": 250,
+});
+
+        
+            
+                var html_e9e46bdb04ce47b1526be3d1e3da117f = $(`<div id="html_e9e46bdb04ce47b1526be3d1e3da117f" style="width: 100.0%; height: 100.0%;">     <b>Scalabrini Bexley</b><br>     <b>Places:</b> 106<br>     <b>Address:</b> 28-34 Harrow Rd, Bexley NSW 2207     </div>`)[0];
+                popup_34c9699249a0955427f63c4ef091b617.setContent(html_e9e46bdb04ce47b1526be3d1e3da117f);
+            
+        
+
+        marker_b90b6b874048ce29f438aeef5c12486d.bindPopup(popup_34c9699249a0955427f63c4ef091b617)
+        ;
+
+        
+    
+    
+                marker_b90b6b874048ce29f438aeef5c12486d.setIcon(icon_bd4e6606733a64e480a7ce6d78070ac1);
+            
+    
+            var marker_ac7524a620807408d2dccf91c93e9aed = L.marker(
+                [-33.92222846224069, 150.9516426274916],
+                {
+}
+            ).addTo(feature_group_29c025cbf3acd72cb25907aaaf2fc27e);
+        
+    
+            var icon_5898bf3ecb87125d6b7c832d7deb8120 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "house-medical",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a0f491be446768a2a679b0d9ca78a964 = L.popup({
+  "maxWidth": 400,
+  "minWidth": 250,
+});
+
+        
+            
+                var html_0e872ea74b250e2e652403ec18d53a2e = $(`<div id="html_0e872ea74b250e2e652403ec18d53a2e" style="width: 100.0%; height: 100.0%;">     <b>Scalabrini Chipping Norton</b><br>     <b>Places:</b> 150<br>     <b>Address:</b> 199 Epsom Rd, Chipping Norton NSW 2170     </div>`)[0];
+                popup_a0f491be446768a2a679b0d9ca78a964.setContent(html_0e872ea74b250e2e652403ec18d53a2e);
+            
+        
+
+        marker_ac7524a620807408d2dccf91c93e9aed.bindPopup(popup_a0f491be446768a2a679b0d9ca78a964)
+        ;
+
+        
+    
+    
+                marker_ac7524a620807408d2dccf91c93e9aed.setIcon(icon_5898bf3ecb87125d6b7c832d7deb8120);
+            
+    
+            var marker_9543ce9ea0fb0c561e995a70633ba11e = L.marker(
+                [-34.3007057210796, 146.0774149250494],
+                {
+}
+            ).addTo(feature_group_29c025cbf3acd72cb25907aaaf2fc27e);
+        
+    
+            var icon_b95fe90888563aee750079d1bd07e9db = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "house-medical",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6553cdddea39c80b8d8fd2d587b42a34 = L.popup({
+  "maxWidth": 400,
+  "minWidth": 250,
+});
+
+        
+            
+                var html_41c3a7811322d76ff649c4b2fd64233b = $(`<div id="html_41c3a7811322d76ff649c4b2fd64233b" style="width: 100.0%; height: 100.0%;">     <b>Scalabrini Griffith</b><br>     <b>Places:</b> 88<br>     <b>Address:</b> 650 Oakes Rd Yoogali via, Griffith NSW 2680     </div>`)[0];
+                popup_6553cdddea39c80b8d8fd2d587b42a34.setContent(html_41c3a7811322d76ff649c4b2fd64233b);
+            
+        
+
+        marker_9543ce9ea0fb0c561e995a70633ba11e.bindPopup(popup_6553cdddea39c80b8d8fd2d587b42a34)
+        ;
+
+        
+    
+    
+                marker_9543ce9ea0fb0c561e995a70633ba11e.setIcon(icon_b95fe90888563aee750079d1bd07e9db);
+            
+    
+            var marker_576a4c6d0113225dc133393b6c419fe0 = L.marker(
+                [-33.85770098057129, 151.14721082564557],
+                {
+}
+            ).addTo(feature_group_29c025cbf3acd72cb25907aaaf2fc27e);
+        
+    
+            var icon_0e70a92382d4f540e799ad568fe573f0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "house-medical",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a845ebaa17f798376c0e8fe0b1dd2319 = L.popup({
+  "maxWidth": 400,
+  "minWidth": 250,
+});
+
+        
+            
+                var html_c7fddffedc14501f82a24dcdf4b02ab9 = $(`<div id="html_c7fddffedc14501f82a24dcdf4b02ab9" style="width: 100.0%; height: 100.0%;">     <b>Scalabrini The village</b><br>     <b>Places:</b> 127<br>     <b>Address:</b> 5 Mary St, Drummoyne NSW 2047     </div>`)[0];
+                popup_a845ebaa17f798376c0e8fe0b1dd2319.setContent(html_c7fddffedc14501f82a24dcdf4b02ab9);
+            
+        
+
+        marker_576a4c6d0113225dc133393b6c419fe0.bindPopup(popup_a845ebaa17f798376c0e8fe0b1dd2319)
+        ;
+
+        
+    
+    
+                marker_576a4c6d0113225dc133393b6c419fe0.setIcon(icon_0e70a92382d4f540e799ad568fe573f0);
+            
+    
+            feature_group_29c025cbf3acd72cb25907aaaf2fc27e.addTo(map_8b7f9224efe42ca3972d9bb8256f9060);
+        
+    
+            var layer_control_78c5df4ee98aafcfbc84d3deab9f93e0_layers = {
+                base_layers : {
+                    "openstreetmap" : tile_layer_381619e48e304619b1aba153c6cd6b3e,
+                },
+                overlays :  {
+                    "Salvation Army RACs" : feature_group_5b2484fa1409b2597885fbee6d937f7d,
+                    "Scalabrinian Parishes" : feature_group_ac3b6930977d932f64a05d66b788f20b,
+                    "Scalabrini RACs" : feature_group_29c025cbf3acd72cb25907aaaf2fc27e,
+                },
+            };
+            let layer_control_78c5df4ee98aafcfbc84d3deab9f93e0 = L.control.layers(
+                layer_control_78c5df4ee98aafcfbc84d3deab9f93e0_layers.base_layers,
+                layer_control_78c5df4ee98aafcfbc84d3deab9f93e0_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": false,
+  "autoZIndex": true,
+}
+            ).addTo(map_8b7f9224efe42ca3972d9bb8256f9060);
+
+        
+</script>
+</html>
